@@ -1,8 +1,5 @@
 # DevArts Business Wiki
 
-Navigation for the plan pages. What each file holds:
-[REPO_INDEX](../../REPO_INDEX.md).
-
 ## Plan
 
 - [[Business Overview]]
@@ -13,12 +10,10 @@ Navigation for the plan pages. What each file holds:
 - [[Operations Plan]]
 - [[Milestones]]
 - [[3-Minute Pitch]]
+- [[Partner Platform]]
 
 ## Records and reference
 
-- [[First Stage Lab Application]]
-- [[DevArts Timeline]] (brand/entity dates, single home)
-- Repository naming conventions: `../../../foundation/reference/repo-naming.md` (org scope)
-- Legal: [privacy policy](../legal/privacy-policy.md),
-  [terms of service](../legal/terms-of-service.md)
-- External communications log: [vault](../../vault/README.md) (encrypted)
+- [[First Stage Lab Application]] (archived program record, not current positioning)
+- [[DevArts Timeline]] (brand and entity dates)
+- Legal: [privacy policy](../legal/privacy-policy.md), [terms of service](../legal/terms-of-service.md)

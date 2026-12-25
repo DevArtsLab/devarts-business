@@ -1,75 +1,49 @@
 # 3-Minute Pitch
 
-Talk track. Figures are cited, not restated: market stats
-[Market Analysis](Market-Analysis.md), prices
-[Products and Services](Products-and-Services.md), targets
-[Milestones](Milestones.md).
-
----
-
 ## 1. Problem
 
-Many organizations, small business owners, and early-stage entrepreneurs
-struggle to establish a professional online presence. They lack the
-technical skills to build modern applications, cannot afford agency
-prices, or end up with generic templates that do not reflect their brand.
-
-**This digital gap limits their ability to attract clients, grow revenue, and compete in an online-first economy.**
+- AI adoption is no longer the hard part.
+- Production is.
+- Organizations have pilots, scattered automations, and manual operations.
+- Those systems often fail when real users, sensitive data, cost controls, approvals, and ongoing change arrive.
 
 ---
 
 ## 2. Customers
 
-Local small businesses, nonprofits, freelancers, and early-stage
-entrepreneurs (segments and personas: [Market Analysis](Market-Analysis.md#target-market)).
-Plus a global product audience: privacy-conscious professionals who want
-AI tooling they own, not another hosted subscription.
+- High-growth startups and innovation teams that need agentic products and operations in production.
+- High-impact organizations that need intelligence, revenue operations, and service automation without adding operational complexity.
 
 ---
 
-## 3. Unique Value Proposition
+## 3. Value Proposition
 
-Full-stack web development plus AI-powered tooling, delivered at
-accessible price points. We operate in the orchestration tier
-([Market Analysis](Market-Analysis.md#industry-overview)).
-
-| vs. DIY Builders       | vs. Agencies         |
-| ---------------------- | -------------------- |
-| Custom design          | Accessible pricing   |
-| Real developer support | Fast turnaround      |
-| Personalized solutions | Direct communication |
-
-**Proof:** production Cloudflare edge stack serving devartslab.com,
-docs, data, mail, and american-community-network; full repo portfolio
-under the DevArtsLab org.
+- DevArts Lab builds production agentic systems.
+- The lab combines application engineering, workflow automation, data integration, edge operations, and human approval into one delivery system.
+- The result is a measurable operational improvement with evidence.
 
 ---
 
-## 4. Two Revenue Tracks
+## 4. Proof
 
-- **Services:** fixed-scope packages and monthly plans -
-  [Products and Services](Products-and-Services.md#service-packages).
-- **Product:** self-hosted career tracker, free core,
-  global distribution -
-  [Products and Services](Products-and-Services.md#product-line-dev-47).
+- The proof is operating machinery, not a claim deck.
+- The lab maintains reusable production architectures and controlled delivery infrastructure.
+- Capability inventory: [Operations Plan](Operations-Plan.md#production-capabilities).
 
 ---
 
-## 5. Key Partners
+## 5. Offer
 
-| Partner Type              | Examples                                    | Value                        |
-| ------------------------- | ------------------------------------------- | ---------------------------- |
-| **Business Associations** | Chambers of commerce, local business groups | Referral pipelines           |
-| **Educational Programs**  | Coding bootcamps, workforce development     | Graduate portfolio services  |
-| **Tech Providers**        | Web application, cloud and AI providers     | Integrated solutions         |
-| **Creative Networks**     | Freelance communities                       | Co-marketing, subcontracting |
+- Start with a diagnostic when the operational baseline is unclear.
+- Move directly to a production pilot when the workflow and value are already known.
+- Expand into a platform build or managed operations only after the first system proves itself.
 
 ---
 
-## 6. Year 2 Targets
+## 6. Ask
 
-3-5 paying projects, first external product adopters, first recurring
-maintenance plan. Roadmap and risks: [Milestones](Milestones.md).
+- Name one repeated workflow that costs meaningful staff time, blocks growth, or delays a product initiative.
+- DevArts Lab will baseline it, design the production path, and turn it into a measured production workflow.
 
 ---
 

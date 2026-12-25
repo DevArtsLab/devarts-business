@@ -2,48 +2,44 @@
 
 ## Executive Summary
 
-**DevArts Lab** is a digital development and creative solutions studio that empowers individuals, small businesses, and early-stage entrepreneurs to build a strong online presence using modern web technologies and AI-driven tools. DevArts Lab helps organizations and professionals operate digital systems in production with automated pipelines and AI-driven tools delivered at accessible prices. A self-hosted software product line (local-LLM career tooling, DEV-47) extends the studio's reach beyond local services to a global user base.
+- **DevArts Lab** is a production systems studio for governed AI operations.
+- The lab designs, builds, and operates production agentic systems for organizations whose manual operations limit growth.
+- Delivery combines application engineering, workflow automation, data integration, deployment, operational controls, and human approval at externally visible boundaries.
 
-| Field              | Details                                           |
-| ------------------ | ------------------------------------------------- |
-| **Business Name**  | DevArts Lab                                       |
-| **Website**        | www.devartslab.com (live)                         |
-| **Business Stage** | Bootstrapping                                     |
-| **Industry**       | Information Technology - Web Development          |
-| **Offering Type**  | Services + self-hosted software (engineering R&D) |
+| Field              | Details                                              |
+| ------------------ | ---------------------------------------------------- |
+| **Business Name**  | DevArts Lab                                          |
+| **Website**        | www.devartslab.com (live)                            |
+| **Business Stage** | Bootstrapping                                        |
+| **Industry**       | Applied AI, software systems, workflow automation    |
+| **Offering Type**  | Scoped builds, production pilots, managed operations |
 
-<!-- Note: DevArts brand evolved into devartslab.com domain, due to domain unavailability, so we use devartslab.com -->
+## Mission
 
-## Mission Statement
-
-To make high-quality digital presence accessible to everyone, regardless of technical background or budget, through smart automation and personalized design.
-
----
-
-## Vision Statement
-
-To become the studio that organizations and professionals turn to when they need digital systems in production, automated pipelines, and AI-driven tools delivered with speed and quality.
+- Turn proven agentic engineering into measurable operating capacity for ambitious organizations.
 
 ---
 
-## Core Values
+## Vision
 
-- **Craft** - professional engineering quality
-- **Accessible pricing** - cost effective solutions
-- **Automation-first** - workflows that reduce manual work
-- **Outcome-focused** - measurable results
-- **Impact-driven** - meaningful experience
+- Become the independent lab organizations choose when AI investment must produce production systems, operational leverage, and verifiable outcomes.
 
 ---
 
-## Why DevArts Lab?
+## Operating Principles
 
-| Strength                | Description                                      |
-| ----------------------- | ------------------------------------------------ |
-| **Technical Expertise** | Full-stack and AI integration skills             |
-| **Design Focus**        | Strong design and cloud deployment capabilities  |
-| **Creative Freedom**    | Allows creative expression with community impact |
-| **Scalability**         | Online-first business model scales easily        |
+- **Production before prototype** - systems must survive real users, data, cost controls, and review.
+- **Outcome evidence** - every engagement tracks hours returned, cycle time, error rate, reliability, or cost.
+- **Human authority** - people approve client-visible output, production changes, sensitive actions, and spend.
+- **Owned leverage** - reusable delivery systems and controls compound across engagements.
+
+---
+
+## Position
+
+- DevArts Lab sells production operating capacity for organizations adopting AI-enabled operations.
+- Web experience work is delivered as part of an operational workflow or product surface.
+- Delivery capability is defined in [Operations Plan](Operations-Plan.md).
 
 ---
 
