@@ -1,9 +1,10 @@
 # First Stage Lab
 
-> **Record type:** Program participation record. ULEM.org First Stage Lab.
-> **Program:** First Stage Lab, Urban League of Eastern Massachusetts (ULEM).
-> **Cohort attended:** Cohort 3 - sessions Nov 10, 17, 24 and Dec 1, 8, 15,
-> 2025, 6:00-8:00 PM ET (hybrid). Completed Dec 15, 2025.
+- **Record type:** Program participation record.
+- **Program:** First Stage Lab, Urban League of Eastern Massachusetts (ULEM).
+- **Cohort attended:** Cohort 3.
+- **Sessions:** Nov 10, 17, 24 and Dec 1, 8, 15, 2025, 6:00-8:00 PM ET (hybrid).
+- **Completed:** Dec 15, 2025.
 
 ---
 
@@ -11,7 +12,7 @@
 
 > Over the next year, we plan to design and launch DevArts Lab, a digital development and creative solutions studio that helps small businesses and professionals build a strong online presence using modern web technologies and AI-powered tools. We will focus on validating the concept through pilot projects, collecting client feedback, refining service packages, and establishing a simple yet scalable business model.
 
-**Character count:** ~420/600
+- **Character count:** ~420/600
 
 ---
 

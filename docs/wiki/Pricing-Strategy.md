@@ -1,80 +1,34 @@
 # Pricing Strategy
 
-This page holds pricing rationale only. The numbers live in
-[Products and Services](Products-and-Services.md); the market figures
-live in [Market Analysis](Market-Analysis.md).
+## Pricing Logic
 
-> Reference: [Pricing Guide for B2B SaaS Founders](../../vault/references/pricing-guide-b2b-saas.md)
-> (Stripe 2023; encrypted vault, unlocked clones only). This page
-> distills the guide's framework and binds it to market data tracked on
-> Linear (DEV-125 scan, DEV-47 survey).
-
----
-
-## Guide principles applied
-
-| Principle (guide)                  | How it lands here                                                         |
-| ---------------------------------- | ------------------------------------------------------------------------- |
-| Pick the order of magnitude first  | $100s for portfolios, $1Ks for business sites, scoped for custom/AI       |
-| Extract ~10-15% of value delivered | AI automation priced against hours saved, not feature lists               |
-| Low entry price, graduate upward   | Starter tier lowers the barrier; packages carry a growth path             |
-| Complexity kills                   | Three tiers + four add-ons; no feature matrices                           |
-| Freemium cautiously                | Product core ships free for reach; services never free                    |
-| Cost and price scale together      | Edge + self-hosted stack keeps COGS near $0; recurring plans fund support |
-| Pricing shapes go-to-market        | Low-price packages run self-serve/referral; scoped work runs proposal     |
+- Price against operational value: capacity returned, cycle time reduced, errors avoided, revenue consistency improved.
+- Enter through a diagnostic when the baseline is uncertain.
+- Enter through a production pilot when scope and value are already clear.
+- Keep three commercial steps: diagnose, pilot, operate or expand.
+- Use fixed or scoped prices for delivery.
+- Use hourly pricing only for bounded advisory work.
+- Managed operations prices follow system count, criticality, data sensitivity, and support expectations.
+- Package pricing is reviewed against current market evidence before material changes.
 
 ---
 
-## Market anchors -> implications
+## Value Measurement
 
-Anchor figures: [Market Analysis](Market-Analysis.md).
-
-| Anchor                              | Pricing implication                                                                              |
-| ----------------------------------- | ------------------------------------------------------------------------------------------------ |
-| Hosted career-tool incumbents       | Self-hosted product undercuts on total cost of ownership                                         |
-| Agentic-systems compensation        | Consulting rate sits below the fully-loaded cost of a specialist hire, above commodity freelance |
-| AI skills share of US tech postings | AI add-ons are a growth attach, not a niche upsell                                               |
-| Exec AI-ROI pain                    | Sell outcome scorecards (time saved, error rate), not "AI"                                       |
-| Agentic AI posting growth           | Enterprise tier anchored on agentic pipeline scope                                               |
-| Hosted-tier compliance cost         | Hosted tier must clear its compliance cost in revenue before it returns                          |
+- Manual hours per period before and after.
+- Process cycle time before and after.
+- Exception or error rate.
+- Reliability and incident evidence where relevant.
+- Infrastructure and model cost per unit of work.
+- Adoption or usage evidence where users exist.
 
 ---
 
-## Services track
+## Scope Discipline
 
-Fixed-scope packages, monthly plans, scoped custom work - figures in
-[Products and Services](Products-and-Services.md#service-packages).
-Constraint: founder hours; pricing converts delivery time into
-repeatable packages.
-
-## Product track (DEV-47)
-
-Monetization shape and gates:
-[Products and Services](Products-and-Services.md#product-line-dev-47).
-
-Free core is deliberate, not freemium drift: the guide warns free users
-can devalue a brand, so the free artifact is a complete product (data
-ownership, local LLM) and the paid layer is labor and convenience, which
-hosted incumbents cannot bundle at their subscription prices.
-
----
-
-## Value pricing for AI work
-
-AI automation add-ons price against a scorecard, not effort:
-
-- Baseline the client's manual cost (hours/task, error rate, cycle time).
-- Price at ~10-15% of quantified annual value where measurable.
-- Report delivered value in DORA/SPACE vocabulary (lead time, throughput,
-  failure rate, time saved) - the scorecard execs say is missing.
-
-## Open pricing decisions (product gates)
-
-- Product license vs setup/support-only model - blocked on the n8n
-  license gate in
-  [Products and Services](Products-and-Services.md#product-line-dev-47).
-- Consulting rate band vs value-priced fixed quotes once 3-5 projects land.
-- Whether Year 2 adds a paid template/asset line (low-touch revenue).
+- Compete on production outcomes and implementation judgment, not page count, commodity development hours, or access to AI models.
+- Website work qualifies when it carries an operational workflow or product surface.
+- Expansion follows proven production use, repeatable demand, and available delivery capacity.
 
 ---
 
