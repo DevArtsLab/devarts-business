@@ -2,146 +2,74 @@
 
 ## Industry Overview
 
-Three demand curves meet where DevArts Lab sits:
-
-- **Small-business digital gap.** A large share of local businesses,
-  nonprofits, and independent professionals still lack a professional web
-  presence or run on generic templates. DIY builders (Squarespace,
-  WordPress.com) serve the low end; agencies price out the segment. The
-  underserved middle wants custom quality at accessible prices.
-- **Applied AI orchestration.** Demand for agentic AI skills is the
-  fastest-growing segment in tech hiring (+2043% YoY postings, Dice 2025;
-  RAG +475%, edge intelligence +608%; AI skills in 36% of US tech
-  postings; agentic-systems roles ~$225K median comp - DEV-125 scan). Yet
-  ~2/3 of firms that deployed genAI report unclear ROI - the bottleneck
-  is orchestration, not models (Bain/BCG 2025). Buyers pay for production
-  outcomes, not prototypes.
-
-- **Self-hosted, privacy-first software.** Subscription fatigue and data
-  sensitivity push users toward tools they own. Hosted career-tool
-  incumbents charge $26-40/mo (DEV-47 survey);
-  none ship a self-hosted, local-LLM option. A free core product with
-  $0 recurring COGS distributes globally and feeds the services track.
-
-DevArts Lab operates in the **orchestration tier**: full-stack delivery
-plus agentic pipelines (RAG, evals, edge deployment) packaged so
-non-technical clients get production systems without hiring a team.
-
-Lab-level market signals (hiring metrics, exec AI-ROI pain, growth
-keywords) live in `foundation/reference/market-signals.md` (Linear
-DEV-125 refresh); positioning vocabulary here should align with it.
+- AI adoption is widespread; reliable AI operations are scarce.
+- The buying problem has moved from model access to orchestration: integration, validation, approval, deployment, observability, cost control, and measured operating impact.
+- Automation creates value when it returns staff capacity, shortens cycle time, reduces errors, or makes revenue work more consistent.
+- DevArts Lab operates in the production-orchestration tier.
+- The lab sells systems that carry work across real business processes, not demos that stop at a generated answer.
 
 ---
 
-## Target Market
+## Target Customers
 
-| Segment                                | Description                                                              | Needs                                                           |
-| -------------------------------------- | ------------------------------------------------------------------------ | --------------------------------------------------------------- |
-| **Freelancers & Developers**           | Independent professionals needing portfolio sites                        | Showcase work, attract clients                                  |
-| **Artists & Creatives**                | Visual artists, musicians, content creators                              | Display portfolio, sell work                                    |
-| **Local Small Businesses**             | Restaurants, salons, repair shops without web presence                   | Get found online, accept orders                                 |
-| **Nonprofits**                         | Community organizations with limited budgets                             | Professional presence, donations                                |
-| **Bootcamp Graduates**                 | New developers needing to showcase projects                              | Land first job, stand out                                       |
-| **Early-Stage Entrepreneurs**          | Founders validating ideas                                                | MVP websites, landing pages                                     |
-| **Healthcare & Research Institutions** | Medical researchers, clinical AI teams needing validation infrastructure | AI pipelines, secure cloud deployment, compliance-ready systems |
-| **Job Seekers & Career Switchers**     | Professionals tracking applications and correspondence (product users)   | Organized job hunt, data ownership, no subscription             |
-| **Technical Self-Hosters**             | Developers and privacy-conscious users who run their own stack           | Compose distribution, local LLM, open data store                |
-| **Remote & Global SMBs**               | Small organizations reachable online, outside local networks             | Fixed-scope packages, async delivery                            |
+### 1. High-growth startups and innovation teams
 
----
+- **Buyer:** founder, product leader, operations leader, or innovation owner already investing in software or AI.
+- **Need:** customer-facing or internal agentic applications, workflow automation, data integration, hardened deployment.
+- **Pain:** pilots impress but fail under production requirements; tools multiply faster than ownership; AI spend and ROI stay unclear.
+- **Buys:** diagnostic, production pilot, platform build, managed operations.
+- **Fit signal:** a repeated workflow or product surface where speed, quality, or capacity has measurable value.
 
-## Customer Personas
+### 2. High-impact nonprofits and civic institutions
 
-### Persona 1: The Freelance Developer
+- **Buyer:** executive, revenue operations owner, program operations owner, or technology lead.
+- **Need:** intelligence and revenue operations, membership, and program data flows, service coordination, community-facing automation with human approval.
+- **Pain:** staff capacity disappears into manual coordination; CRM, events, donations, communications, and reporting remain fragmented.
+- **Buys:** intelligence and revenue operations pilot, workflow automation, data portal, managed operations.
+- **Fit signal:** mission demand exceeds staff capacity and the organization already depends on fragmented operational data.
 
-- **Profile:** Independent developer or designer, 1-5 years freelance,
-  income tied to portfolio quality and inbound leads.
-- **Goals:** A portfolio site that wins client trust fast; occasional
-  subcontracting or co-delivery on larger jobs.
-- **Pain points:** No time to build own site while billing client hours;
-  generic templates undersell real skill.
-- **Buys:** Custom portfolio build, edge hosting, lightweight automation
-  (contact pipeline, booking). Price-sensitive; values speed.
-
-### Persona 2: The Local Business Owner
-
-- **Profile:** Restaurant, salon, repair shop, or local service business;
-  no dedicated marketing or IT staff.
-- **Goals:** Get found on search/maps, take orders or bookings online,
-  look credible next to chain competitors.
-- **Pain points:** Agencies quote enterprise prices; DIY tools eat
-  evenings and still look templated; hosting/DNS/email is opaque.
-- **Buys:** Fixed-price business website, managed hosting + email on a
-  monthly plan.
-
-### Persona 3: The Bootcamp Graduate
-
-- **Profile:** Recent bootcamp or career-change graduate building a first
-  professional portfolio to land a junior role.
-- **Goals:** Stand out in a crowded junior market; demonstrate deployed,
-  real projects rather than tutorial clones.
-- **Pain points:** Limited budget; unsure what hiring managers actually
-  look for; portfolio projects lack production polish.
-- **Buys:** Low-cost portfolio package, deployment help, project
-  presentation and write-up polish.
-
-### Persona 4: The Self-Hosting Professional (product user)
-
-- **Profile:** Job seeker or career switcher with enough technical
-  comfort to run Docker Compose; often employed, so
-  application activity is sensitive data.
-- **Goals:** Run a real job-hunt system (records, threads, follow-ups)
-  without handing search data to a hosted SaaS or paying $26-40/mo.
-- **Pain points:** Incumbent trackers are subscription-locked and
-  cloud-only; spreadsheets lose correspondence context; LLM API costs
-  are unpredictable.
-- **Buys:** Nothing upfront - adopts the free self-hosted core; pays for
-  setup help, migration, or support; refers the services track.
+- Fit depends on operational complexity and measurable value rather than organization size.
 
 ---
 
-## Competitor Analysis
+## Buyer Personas
 
-### Services track
+### The operations owner
 
-| Competitor        | Strengths            | Weaknesses              | DevArts Advantage   |
-| ----------------- | -------------------- | ----------------------- | ------------------- |
-| **Squarespace**   | Easy to use          | Limited customization   | Custom development  |
-| **WordPress.com** | Affordable, flexible | Steep learning curve    | Personalized design |
-| **Agencies**      | Full service         | $5K+ entry quotes, slow | Accessible pricing  |
-| **Upwork**        | Large talent pool    | Inconsistent quality    | Reliable expertise  |
+- Owns a repeated process with visible cost: intake, qualification, reporting, follow-up, fulfillment, or member and donor operations.
+- Measures success in hours returned, cycle time, response time, or revenue consistency.
+- Needs a system that fits existing tools before replacing them.
 
-### Product track (DEV-47 anchors)
+### The innovation owner
 
-| Competitor    | Price                        | Weakness vs DevArts product                           |
-| ------------- | ---------------------------- | ----------------------------------------------------- |
-| **Huntr**     | $40/mo, $26.66-30 annualized | Cloud-only, no self-host, no local LLM                |
-| **Teal+**     | $29/30d (~$676/yr weekly)    | Paywalled AI, tracking capped free                    |
-| **Simplify+** | $39.99/mo                    | Auto-apply agent, but data stays on their cloud       |
-| **JobSync**   | Free (OSS)                   | No email ingest, no thread model, no curated catalogs |
-
-Product differentiation: email/conversation-first records, shared curated
-catalogs, local LLM at $0 recurring, open data store.
+- Owns an AI or product initiative that must reach users safely.
+- Measures success in adoption, reliability, deployment speed, controlled cost, and evidence executives can inspect.
+- Needs engineering judgment across models, data, interface, infrastructure, and operations.
 
 ---
 
-## Market Size & Opportunity
+## Competitive Position
 
-- **Reachable market (Year 1-2):** Greater Boston small businesses,
-  nonprofits, and independent professionals reachable through local
-  networks (ULEM/First Stage Lab alumni, chambers, bootcamp communities).
-  Target: 3-5 paying clients in Year 2.
-- **Segment logic:** each delivered project converts into a repeatable
-  package (site build, managed hosting plan, automation add-on), so early
-  custom work compounds into productized services.
-- **Expansion vector:** the same delivery stack (Cloudflare edge +
-  agentic pipelines) serves higher-value org-intelligence work
-  (DEV-16/DEV-18), where buyers budget for outcomes rather than pages.
-- **Global vector:** the self-hosted product (DEV-47) distributes
-  worldwide at zero marginal cost - OSS reach is the top of funnel that
-  local services never had. Hosted tier stays deferred until demand
-  evidence justifies its compliance cost - gate in
-  [Products and Services](Products-and-Services.md#product-line-dev-47).
+| Alternative            | Strength                        | Gap DevArts Lab exploits                                      |
+| ---------------------- | ------------------------------- | ------------------------------------------------------------- |
+| Internal engineering   | Context, ownership              | Scarce capacity; AI operations may not be the core competency |
+| Large consultancy      | Process depth, account coverage | Slow, expensive, often separated from hands-on implementation |
+| Automation platform    | Fast setup, broad connectors    | Weak fit for custom logic, governance, production evidence    |
+| AI prototype shop      | Fast demos                      | Limited operations, reliability, security, cost discipline    |
+| Traditional web agency | Visual delivery                 | Websites without operational systems or measured outcomes     |
+
+- DevArts Lab's position is production engineering plus governed agent orchestration plus operations, priced for focused engagements rather than enterprise transformation programs.
+
+---
+
+## Opportunity Logic
+
+- Start where a repeated workflow already has measurable cost.
+- Convert the first result into a production scorecard: baseline, launched system, operating delta, evidence.
+- Expand from one workflow to adjacent workflows only after the first system survives real use.
+- Package repeated delivery into reusable components.
+- Use repeated demand as the gate for product-style packaging.
+- Compound reusable delivery systems and operating controls across engagements.
 
 ---
 
