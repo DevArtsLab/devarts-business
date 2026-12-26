@@ -30,7 +30,7 @@
 
 - **Production before prototype** - systems must survive real users, data, cost controls, and review.
 - **Outcome evidence** - every engagement tracks hours returned, cycle time, error rate, reliability, or cost.
-- **Human authority** - people approve client-visible output, production changes, sensitive actions, and spend.
+- **Human authority** - people approve what ships; standards in [Operations Plan](Operations-Plan.md#delivery-standards).
 - **Owned leverage** - reusable delivery systems and controls compound across engagements.
 
 ---
