@@ -41,9 +41,8 @@
 ## Delivery Boundaries
 
 - Every engagement has one accountable owner, one system of record, and one measurable operating outcome.
-- Human approval governs client-visible output, sensitive actions, spend, and production deployment.
-- Existing client systems are integrated before replacement is proposed.
 - Client-specific data and credentials are never carried into reusable components.
+- Delivery standards: [Operations Plan](Operations-Plan.md#delivery-standards).
 
 ---
 

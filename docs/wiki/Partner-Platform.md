@@ -22,8 +22,8 @@
 ## Boundaries
 
 - Partner access is scoped to the engagement and excludes unrelated client credentials, production data, and lab systems.
-- Every production engagement keeps one accountable owner, one approval path, and one measurable operating outcome.
 - Reuse is permitted only after client-specific data, credentials, and commercial terms are removed.
+- Delivery standards and approval rules: [Operations Plan](Operations-Plan.md#delivery-standards).
 
 ---
 
