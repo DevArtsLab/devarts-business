@@ -4,9 +4,8 @@ This page holds pricing rationale only. The numbers live in
 [Products and Services](Products-and-Services.md); the market figures
 live in [Market Analysis](Market-Analysis.md).
 
-> Reference: [Pricing Guide for B2B SaaS Founders](../../vault/references/pricing-guide-b2b-saas.md)
-> (Stripe 2023; encrypted vault, unlocked clones only). This page
-> distills the guide's framework and binds it to market data tracked on
+> Source framework: Stripe's 2023 pricing guide for B2B SaaS founders,
+> distilled here in original wording and bound to market data tracked on
 > Linear (DEV-125 scan, DEV-47 survey).
 
 ---
