@@ -35,7 +35,7 @@ jobs:
       )
     outputs:
       prs: ${{ steps.approved.outputs.prs }}
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     steps:
       - name: Fetch trusted dependency classifier
         env:
@@ -288,7 +288,7 @@ jobs:
     concurrency:
       group: auto-merge-${{ github.repository }}-${{ matrix.item.pr }}
       cancel-in-progress: false
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     steps:
       - name: Fetch trusted dependency classifier
         env:
